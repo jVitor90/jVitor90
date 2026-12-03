@@ -49,7 +49,6 @@ Sistemas desenvolvidos para necessidades reais, com front-end, API e banco de da
 | **Forge Academia** | App de gestão de academia com API dedicada | Flutter · Node.js · TypeScript |
 | **Sistema Caixa** | Sistema de caixa de mercado para o balcão | C# · Windows Forms |
 
-> Detalhes, arquitetura e capturas de tela de cada projeto estão em seus respectivos repositórios e no [portfólio](https://joaovitor.pages.dev/).
 
 ## Em evolução
 
